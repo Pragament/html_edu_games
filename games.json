@@ -68,5 +68,19 @@
     "description": "Explore 3D shapes through 20 visual challenges about faces, edges, vertices, views, and nets. Play solo or discover together.",
     "url": "shape-expedition/index.html",
     "thumbnail": "shape-expedition/thumbnail.svg"
+  },
+  {
+    "id": "factorisation-race",
+    "title": "Factorisation Race",
+    "description": "Race across 24 squares by finding common factors, factoring quadratics, and spotting differences of squares. A two-player Class 8 algebra game.",
+    "url": "factorisation-race/index.html",
+    "thumbnail": "factorisation-race/thumbnail.svg"
+  },
+  {
+    "id": "half-way-race",
+    "title": "Halfway Race",
+    "description": "Compare fractions with one half to move along a 20-square trail. Play with 2–4 players and use fraction strips to check your thinking.",
+    "url": "half-way-race/index.html",
+    "thumbnail": "half-way-race/thumbnail.svg"
   }
 ]

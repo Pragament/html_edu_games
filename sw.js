@@ -1,7 +1,15 @@
 /* Network first keeps the games and shared puzzle data current; cached copies work offline. */
 const SENTENCE_ARENA_VERSION = '1.3.2-2026.11.07';
-const CACHE = `edu-games-v17-sentence-${SENTENCE_ARENA_VERSION}`;
+const CACHE = `edu-games-v19-sentence-${SENTENCE_ARENA_VERSION}`;
 const ASSETS = [
+  "./half-way-race/index.html",
+  "./half-way-race/style.css",
+  "./half-way-race/game.js",
+  "./half-way-race/thumbnail.svg",
+  "./factorisation-race/index.html",
+  "./factorisation-race/style.css",
+  "./factorisation-race/game.js",
+  "./factorisation-race/thumbnail.svg",
   "./shape-expedition/index.html",
   "./shape-expedition/style.css",
   "./shape-expedition/game.js",
