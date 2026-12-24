@@ -89,5 +89,12 @@
     "description": "Calculate gradients and challenge a computer explorer across eight card rounds. Choose from three levels: equations, rearranging, or coordinates.",
     "url": "gradient-clash/index.html",
     "thumbnail": "gradient-clash/thumbnail.svg"
+  },
+  {
+    "id": "fraction-splash",
+    "title": "Fraction Splash!",
+    "description": "Find three equivalent fractions and reveal a colourful fraction wall. Six rounds with stacked fractions, explanations, and a final splash report.",
+    "url": "fraction-splash/index.html",
+    "thumbnail": "fraction-splash/thumbnail.svg"
   }
 ]
