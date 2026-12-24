@@ -82,5 +82,12 @@
     "description": "Compare fractions with one half to move along a 20-square trail. Play with 2–4 players and use fraction strips to check your thinking.",
     "url": "half-way-race/index.html",
     "thumbnail": "half-way-race/thumbnail.svg"
+  },
+  {
+    "id": "gradient-clash",
+    "title": "Gradient Clash",
+    "description": "Calculate gradients and challenge a computer explorer across eight card rounds. Choose from three levels: equations, rearranging, or coordinates.",
+    "url": "gradient-clash/index.html",
+    "thumbnail": "gradient-clash/thumbnail.svg"
   }
 ]
