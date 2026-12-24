@@ -103,5 +103,12 @@
     "description": "Draw, pair fractions that add to one, and discard to clear your hand before the computer. An 80-card fraction strategy game.",
     "url": "safari-whole/index.html",
     "thumbnail": "safari-whole/thumbnail.svg"
+  },
+  {
+    "id": "deck-discovery",
+    "title": "Deck of Discovery",
+    "description": "Flip fraction cards and spot pairs that add to one to capture the shared pile. A turn-based discovery game for 2–4 players.",
+    "url": "deck-discovery/index.html",
+    "thumbnail": "deck-discovery/thumbnail.svg"
   }
 ]

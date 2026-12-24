@@ -1,7 +1,11 @@
 /* Network first keeps the games and shared puzzle data current; cached copies work offline. */
 const SENTENCE_ARENA_VERSION = '1.3.2-2026.11.07';
-const CACHE = `edu-games-v22-sentence-${SENTENCE_ARENA_VERSION}`;
+const CACHE = `edu-games-v23-sentence-${SENTENCE_ARENA_VERSION}`;
 const ASSETS = [
+  "./deck-discovery/index.html",
+  "./deck-discovery/style.css",
+  "./deck-discovery/game.js",
+  "./deck-discovery/thumbnail.svg",
   "./safari-whole/index.html",
   "./safari-whole/style.css",
   "./safari-whole/game.js",
