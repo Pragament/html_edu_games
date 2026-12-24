@@ -96,5 +96,12 @@
     "description": "Find three equivalent fractions and reveal a colourful fraction wall. Six rounds with stacked fractions, explanations, and a final splash report.",
     "url": "fraction-splash/index.html",
     "thumbnail": "fraction-splash/thumbnail.svg"
+  },
+  {
+    "id": "safari-whole",
+    "title": "Safari Whole-in-One",
+    "description": "Draw, pair fractions that add to one, and discard to clear your hand before the computer. An 80-card fraction strategy game.",
+    "url": "safari-whole/index.html",
+    "thumbnail": "safari-whole/thumbnail.svg"
   }
 ]
