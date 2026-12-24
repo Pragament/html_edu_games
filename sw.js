@@ -1,7 +1,11 @@
 /* Network first keeps the games and shared puzzle data current; cached copies work offline. */
 const SENTENCE_ARENA_VERSION = '1.3.2-2026.11.07';
-const CACHE = `edu-games-v16-sentence-${SENTENCE_ARENA_VERSION}`;
+const CACHE = `edu-games-v17-sentence-${SENTENCE_ARENA_VERSION}`;
 const ASSETS = [
+  "./shape-expedition/index.html",
+  "./shape-expedition/style.css",
+  "./shape-expedition/game.js",
+  "./shape-expedition/thumbnail.svg",
   "./root-quest/index.html",
   "./root-quest/style.css",
   "./root-quest/game.js",

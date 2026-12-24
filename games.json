@@ -61,5 +61,12 @@
     "description": "Race across 24 squares with square roots, cube roots, and bonus challenges. A two-player maths quest adapted from the Class 8 student game.",
     "url": "root-quest/index.html",
     "thumbnail": "root-quest/thumbnail.svg"
+  },
+  {
+    "id": "shape-expedition",
+    "title": "Shape Expedition",
+    "description": "Explore 3D shapes through 20 visual challenges about faces, edges, vertices, views, and nets. Play solo or discover together.",
+    "url": "shape-expedition/index.html",
+    "thumbnail": "shape-expedition/thumbnail.svg"
   }
 ]
