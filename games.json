@@ -110,5 +110,40 @@
     "description": "Flip fraction cards and spot pairs that add to one to capture the shared pile. A turn-based discovery game for 2–4 players.",
     "url": "deck-discovery/index.html",
     "thumbnail": "deck-discovery/thumbnail.svg"
+  },
+  {
+    "id": "equivalent-superheroes",
+    "title": "Equivalent Fraction Superheroes",
+    "description": "Loop the board and solve equivalent fractions to collect answer tokens. A ten-turn mission for 2–4 players.",
+    "url": "equivalent-superheroes/index.html",
+    "thumbnail": "equivalent-superheroes/thumbnail.svg"
+  },
+  {
+    "id": "super-maths-junior",
+    "title": "Super Maths · Junior",
+    "description": "Apply arithmetic operations to landing squares on the printed 1–100 board. Roll, calculate, and race with 2–4 players.",
+    "url": "super-maths-junior/index.html",
+    "thumbnail": "super-maths-junior/thumbnail.svg"
+  },
+  {
+    "id": "super-maths-senior",
+    "title": "Super Maths · Senior",
+    "description": "Race across 100 squares with powers, roots, LCM, GCD, averages, and BODMAS. An advanced board game for 2–4 players.",
+    "url": "super-maths-senior/index.html",
+    "thumbnail": "super-maths-senior/thumbnail.svg"
+  },
+  {
+    "id": "roll-convert",
+    "title": "Roll and Convert",
+    "description": "Roll to choose a row, convert an improper fraction, and claim a square. Connect four on a two-player 6 × 6 strategy board.",
+    "url": "roll-convert/index.html",
+    "thumbnail": "roll-convert/thumbnail.svg"
+  },
+  {
+    "id": "prime-jump",
+    "title": "Prime Jump!",
+    "description": "Classify prime, composite, and neither on a 30-square race. Collect prime stars and play with 2–4 people.",
+    "url": "prime-jump/index.html",
+    "thumbnail": "prime-jump/thumbnail.svg"
   }
 ]

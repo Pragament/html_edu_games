@@ -1,7 +1,27 @@
 /* Network first keeps the games and shared puzzle data current; cached copies work offline. */
 const SENTENCE_ARENA_VERSION = '1.3.2-2026.11.07';
-const CACHE = `edu-games-v23-sentence-${SENTENCE_ARENA_VERSION}`;
+const CACHE = `edu-games-v24-sentence-${SENTENCE_ARENA_VERSION}`;
 const ASSETS = [
+  "./shared/math.js",
+  "./shared/games.css",
+  "./shared/race.js",
+  "./shared/super-maths.js",
+  "./equivalent-superheroes/index.html",
+  "./equivalent-superheroes/game.js",
+  "./equivalent-superheroes/thumbnail.svg",
+  "./super-maths-junior/index.html",
+  "./super-maths-junior/game.js",
+  "./super-maths-junior/thumbnail.svg",
+  "./super-maths-senior/index.html",
+  "./super-maths-senior/game.js",
+  "./super-maths-senior/thumbnail.svg",
+  "./roll-convert/index.html",
+  "./roll-convert/game.js",
+  "./roll-convert/thumbnail.svg",
+  "./prime-jump/index.html",
+  "./prime-jump/game.js",
+  "./prime-jump/thumbnail.svg",
+
   "./deck-discovery/index.html",
   "./deck-discovery/style.css",
   "./deck-discovery/game.js",
