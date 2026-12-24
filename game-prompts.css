@@ -1,0 +1,22 @@
+/* Namespaced so prompt panels can live alongside every game's own controls. */
+.game-prompt{--gp-bg:#f6f9fb;--gp-ink:#263d4f;--gp-muted:#526c7e;--gp-line:#cbdbe4;--gp-code:#edf2f6;--gp-button:#285e7c;box-sizing:border-box;position:relative;width:100%;margin:24px 0 0;background:var(--gp-bg);color:var(--gp-ink);border:1px solid var(--gp-line);border-radius:14px;overflow:hidden;font:14px/1.65 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;word-spacing:normal;color-scheme:light;text-align:left}
+.game-prompt *{box-sizing:border-box}
+.game-prompt .game-prompt-disclosure{display:block;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:inherit;box-shadow:none}
+.game-prompt .game-prompt-disclosure>summary{display:list-item;list-style:disclosure-closed inside;min-height:68px;margin:0;padding:20px 145px 18px 16px;cursor:pointer;color:var(--gp-ink);font:700 14px/1.6 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;text-transform:none;background:transparent;border:0}
+.game-prompt .game-prompt-disclosure[open]>summary{list-style-type:disclosure-open;border-bottom:1px solid var(--gp-line)}
+.game-prompt .game-prompt-copy{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;justify-content:center;width:118px;min-height:42px;margin:0;padding:8px 10px;color:#fff;background:var(--gp-button);border:1px solid var(--gp-button);border-radius:8px;cursor:pointer;font:700 13px/1.4 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;text-transform:none;box-shadow:none;white-space:normal}
+.game-prompt .game-prompt-copy:disabled{cursor:wait;opacity:.75}
+.game-prompt .game-prompt-copy:hover:enabled{filter:brightness(1.1)}
+.game-prompt .game-prompt-copy:focus-visible,.game-prompt summary:focus-visible,.game-prompt .game-prompt-text:focus-visible{outline:3px solid #b98720;outline-offset:-3px}
+.game-prompt .game-prompt-content{padding:16px}
+.game-prompt .game-prompt-content>p{margin:0 0 16px;color:var(--gp-muted);font:14px/1.7 "Segoe UI",system-ui,sans-serif}
+.game-prompt .game-prompt-text{display:block;max-height:460px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;margin:0 0 22px;padding:16px;border:1px solid var(--gp-line);border-radius:9px;background:var(--gp-code);color:var(--gp-ink);font:13px/1.75 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:normal;text-align:left;scrollbar-gutter:stable}
+.game-prompt .game-prompt-content h3{margin:0 0 12px;padding:0;color:var(--gp-ink);font:750 17px/1.5 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;text-transform:none}
+.game-prompt .game-prompt-aspects{display:block;margin:0;padding:0 0 0 20px;list-style:disc outside;columns:auto;font:14px/1.7 "Segoe UI",system-ui,sans-serif}
+.game-prompt .game-prompt-aspects li{display:list-item;margin:0 0 12px;padding:0;color:var(--gp-ink)}
+.game-prompt .game-prompt-aspects strong{font-weight:750;color:var(--gp-ink)}
+.game-prompt .game-prompt-status{margin:0;padding:8px 16px 12px;color:var(--gp-muted);font:12px/1.6 "Segoe UI",system-ui,sans-serif}
+.game-prompt .game-prompt-status:empty{display:none}
+.games .game-prompt{--gp-bg:#15243b;--gp-ink:#e2e8f0;--gp-muted:#b6c3d8;--gp-line:#344d6a;--gp-code:#0e1b30;--gp-button:#28577f;margin:0;border:0;border-top:1px solid var(--gp-line);border-radius:0;color-scheme:dark}
+@media(prefers-reduced-motion:reduce){.game-prompt *{scroll-behavior:auto}}
+@media print{.game-prompt{display:none!important}}

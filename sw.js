@@ -1,7 +1,9 @@
 /* Network first keeps the games and shared puzzle data current; cached copies work offline. */
 const SENTENCE_ARENA_VERSION = '1.3.2-2026.11.07';
-const CACHE = `edu-games-v24-sentence-${SENTENCE_ARENA_VERSION}`;
+const CACHE = `edu-games-v25-sentence-${SENTENCE_ARENA_VERSION}`;
 const ASSETS = [
+  "./game-prompts.js",
+  "./game-prompts.css",
   "./shared/math.js",
   "./shared/games.css",
   "./shared/race.js",
