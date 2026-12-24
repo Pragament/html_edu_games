@@ -47,5 +47,12 @@
     "description": "Convert improper fractions to mixed numbers and claim four squares in a row. A strategy game for two players on one device.",
     "url": "fraction-four/index.html",
     "thumbnail": "fraction-four/thumbnail.svg"
+  },
+  {
+    "id": "memory-safari",
+    "title": "Memory Safari",
+    "description": "Reveal hidden fraction cards and find pairs that add to one whole. A memory challenge to play solo or solve together.",
+    "url": "memory-safari/index.html",
+    "thumbnail": "memory-safari/thumbnail.svg"
   }
 ]

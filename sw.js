@@ -1,7 +1,11 @@
 /* Network first keeps the games and shared puzzle data current; cached copies work offline. */
 const SENTENCE_ARENA_VERSION = '1.3.2-2026.11.07';
-const CACHE = `edu-games-v14-sentence-${SENTENCE_ARENA_VERSION}`;
+const CACHE = `edu-games-v15-sentence-${SENTENCE_ARENA_VERSION}`;
 const ASSETS = [
+  "./memory-safari/index.html",
+  "./memory-safari/style.css",
+  "./memory-safari/game.js",
+  "./memory-safari/thumbnail.svg",
   "./fraction-four/index.html",
   "./fraction-four/style.css",
   "./fraction-four/game.js",
