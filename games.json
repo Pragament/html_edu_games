@@ -54,5 +54,12 @@
     "description": "Reveal hidden fraction cards and find pairs that add to one whole. A memory challenge to play solo or solve together.",
     "url": "memory-safari/index.html",
     "thumbnail": "memory-safari/thumbnail.svg"
+  },
+  {
+    "id": "root-quest",
+    "title": "Root Quest",
+    "description": "Race across 24 squares with square roots, cube roots, and bonus challenges. A two-player maths quest adapted from the Class 8 student game.",
+    "url": "root-quest/index.html",
+    "thumbnail": "root-quest/thumbnail.svg"
   }
 ]
